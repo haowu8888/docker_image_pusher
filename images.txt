@@ -1,1 +1,2 @@
-docker.io/gloridust/woc-panel:latest
+tailscale/tailscale:latest
+tailscale/tailscale:v1.104.7
